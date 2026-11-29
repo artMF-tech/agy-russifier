@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agy-russifier",
+  "displayName": "Русификатор",
+  "version": "0.1.0",
+  "description": "Переводит интерфейс Antigravity и панели плагинов на русский язык в реальном времени.",
+  "author": "Antigravity Russifier contributors",
+  "suggestedPrompts": [
+    "Открой панель русификатора",
+    "Покажи, сколько строк уже переведено"
+  ],
+  "homepage": "https://github.com/artMF-tech/agy-russifier",
+  "repository": "https://github.com/artMF-tech/agy-russifier"
+}
